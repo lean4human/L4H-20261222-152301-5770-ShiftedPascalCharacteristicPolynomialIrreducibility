@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order zero has the constant characteristic polynomial one and is excluded by the source.",
+      "clause": "matrix",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "The entry casts the binomial coefficient with upper argument the zero-based row plus one and lower argument the zero-based column to the rational field.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every positive natural matrix order is required, with no finite upper bound or congruence restriction.",
+      "scope_and_credit": "This is the open question posed by Philip Weiss. Peter Taylor and Fred Hucht are credited for the Touchard and Stirling observations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order zero has the constant characteristic polynomial one and is excluded by the source.",
+      "clause": "indices",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "Fin n places both row and column indices in the zero-based interval from zero to one less than n.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every positive natural matrix order is required, with no finite upper bound or congruence restriction.",
+      "scope_and_credit": "This is the open question posed by Philip Weiss. Peter Taylor and Fred Hucht are credited for the Touchard and Stirling observations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order zero has the constant characteristic polynomial one and is excluded by the source.",
+      "clause": "field",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "The integer binomial entries are embedded into the field of rational numbers before forming the polynomial.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every positive natural matrix order is required, with no finite upper bound or congruence restriction.",
+      "scope_and_credit": "This is the open question posed by Philip Weiss. Peter Taylor and Fred Hucht are credited for the Touchard and Stirling observations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order zero has the constant characteristic polynomial one and is excluded by the source.",
+      "clause": "determinant",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "Matrix.charpoly computes the determinant of the variable times the identity minus the matrix, with polynomial coefficients.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every positive natural matrix order is required, with no finite upper bound or congruence restriction.",
+      "scope_and_credit": "This is the open question posed by Philip Weiss. Peter Taylor and Fred Hucht are credited for the Touchard and Stirling observations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order zero has the constant characteristic polynomial one and is excluded by the source.",
+      "clause": "irreducible",
+      "conclusion": "The rational polynomial has no decomposition into a product of two nonunits. The asserted irreducibility is tested over the field of rational coefficients.",
+      "definitions": "The entry casts the binomial coefficient with upper argument the zero-based row plus one and lower argument the zero-based column to the rational field.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every positive natural matrix order is required, with no finite upper bound or congruence restriction.",
+      "scope_and_credit": "This is the open question posed by Philip Weiss. Peter Taylor and Fred Hucht are credited for the Touchard and Stirling observations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the polynomial t minus one. Order zero has the constant characteristic polynomial one and is excluded by the source.",
+      "clause": "all",
+      "conclusion": "At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals.",
+      "definitions": "The entry casts the binomial coefficient with upper argument the zero-based row plus one and lower argument the zero-based column to the rational field.",
+      "dependencies": "Mathlib supplies the natural binomial coefficient, rational matrix and characteristic polynomial. Monic integer matrix polynomials transfer to the rational field by scalar extension.",
+      "hypotheses": "Positive orders only are legal. Its square dimension equals the given order and fixes both finite index sets. The coefficient field is the rationals.",
+      "nonvacuity": "The shifted matrix at order two has rows one, one and one, two. Its characteristic polynomial has coefficients one, minus three, one in ascending order.",
+      "quantifiers": "Every positive natural matrix order is required, with no finite upper bound or congruence restriction.",
+      "scope_and_credit": "The universal question has no order cap. Neither the reported experiment nor the order-five Lean proof covers all positive natural orders.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4d9f8b9d771e4f85fab6b0768c3ad4199ddd3f5eccfe9df58449755f55da37de",
+  "repository": "lean4human/L4H-20261222-152301-5770-ShiftedPascalCharacteristicPolynomialIrreducibility",
+  "reviewer_operation": "site-review-l66D5oc1CrkKT1X6L4SGI4jDGjGx_rJNcN3K25gBasA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every positive natural matrix order is required, with no finite upper bound or congruence restriction. At each required order the characteristic polynomial of that specific matrix is irreducible over the rationals. The entries start with binomial row one and take only the original first columns. https://mathoverflow.net/questions/515444/does-shifting-pascal-s-triangle-give-irreducible-characteristic-polynomials",
+  "source_digest": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34",
+  "target_id": "proposition"
+}
