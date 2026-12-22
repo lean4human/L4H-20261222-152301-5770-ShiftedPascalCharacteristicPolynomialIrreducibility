@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "7a516610dba13e3ae05ceba30e349f35ba5dbb1786d2ff9d6cd4d54cc80326ef",
-      "source": {
-        "revision": "0beb6a12037dc9ba4239179c547256d015638484",
-        "path": "README.md",
-        "sha256": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34",
-        "authors": [
-          "Philip Weiss"
-        ],
-        "locator": "MathOverflow 515444, revision 1, opening definition and final question",
-        "prior_credit": "Philip Weiss asked the question on MathOverflow. Peter Taylor pointed out the connection with Touchard polynomials and Fred Hucht described the signed Stirling coefficients in the comments."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $n\\ge 1$, let $P_n$ be the rational matrix with entries $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Is $\\det(tI_n-P_n)$ irreducible in $\\mathbb Q[t]$ for every such $n$?",
@@ -35,7 +23,43 @@
           "title": "移位帕斯卡矩阵的特征多项式是否总不可约？",
           "value": "解决一般阶数的情形，就能判定只把行起点后移一行是否总会得到有理数域上的不可约多项式。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Order one is included. The row argument is increased by one and the column argument is unchanged. There is no upper bound on the order.",
+        "correspondence": {
+          "conclusion": "For every integer $n\\ge 1$, let $P_n$ be the rational matrix with entries $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Is $\\det(tI_n-P_n)$ irreducible in $\\mathbb Q[t]$ for every such $n$?",
+          "correspondence": "The row and column types range from zero through one less than the dimension. Nat.choose is evaluated before casting to the rationals. Matrix.charpoly takes the determinant of the variable times the identity minus the matrix. Irreducible applies in the polynomial ring over the rationals.",
+          "definitions": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+          "hypotheses": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+          "reviewer": "site-review-l66D5oc1CrkKT1X6L4SGI4jDGjGx_rJNcN3K25gBasA",
+          "scope": "Order one is included. The row argument is increased by one and the column argument is unchanged. There is no upper bound on the order.",
+          "source_statement": "For every integer $n\\ge 1$, let $P_n$ be the rational matrix with entries $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Is $\\det(tI_n-P_n)$ irreducible in $\\mathbb Q[t]$ for every such $n$?"
+        },
+        "dependencies": "Binomial coefficients, finite index types, rational matrices, characteristic polynomials and polynomial irreducibility.",
+        "domains": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+        "evidence": {
+          "audit_sha256": "7cc44793143c8b8c8de605a8cfe505c6a20025cfba7be28a54b2164c11606b69",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4d9f8b9d771e4f85fab6b0768c3ad4199ddd3f5eccfe9df58449755f55da37de"
+        },
+        "nonvacuity": "In dimension one the only matrix entry is one.",
+        "preparer": "site-publication-0beb6a12037dc9ba4239179c547256d015638484",
+        "reviewer": "site-review-l66D5oc1CrkKT1X6L4SGI4jDGjGx_rJNcN3K25gBasA",
+        "source_sha256": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34",
+        "target_digest": "7a516610dba13e3ae05ceba30e349f35ba5dbb1786d2ff9d6cd4d54cc80326ef"
+      },
+      "source": {
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "MathOverflow 515444, revision 1, opening definition and final question",
+        "path": "README.md",
+        "prior_credit": "Philip Weiss asked the question on MathOverflow. Peter Taylor pointed out the connection with Touchard polynomials and Fred Hucht described the signed Stirling coefficients in the comments.",
+        "revision": "0beb6a12037dc9ba4239179c547256d015638484",
+        "sha256": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34"
+      },
+      "state": "ready",
+      "target_digest": "7a516610dba13e3ae05ceba30e349f35ba5dbb1786d2ff9d6cd4d54cc80326ef"
     }
   }
 }

@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "\\binom{i+1}{j}",
+      "id": "matrix",
+      "lean_fragment": "Nat.choose (i.val + 1) j.val",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "0\\le i,j<n",
+      "id": "indices",
+      "lean_fragment": "Matrix (Fin n) (Fin n) ℚ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\mathbb Q",
+      "id": "field",
+      "lean_fragment": "j.val : ℚ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\det(tI_n-P_n)",
+      "id": "determinant",
+      "lean_fragment": "(mo515444Matrix n).charpoly",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "irreducible over",
+      "id": "irreducible",
+      "lean_fragment": "Irreducible (mo515444Matrix n).charpoly",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n\\ge1",
+      "id": "all",
+      "lean_fragment": "∀ n : ℕ, 1 ≤ n →",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-0beb6a12037dc9ba4239179c547256d015638484",
+  "reading": {
+    "en": {
+      "contribution": "An answer for all dimensions would determine whether skipping one row always yields an irreducible polynomial over the rationals.",
+      "credit": "Philip Weiss asked the question on MathOverflow. Peter Taylor pointed out the connection with Touchard polynomials and Fred Hucht described the signed Stirling coefficients in the comments.",
+      "motivation": "The usual Pascal matrix is triangular. What happens to its characteristic polynomial if the first row is skipped?",
+      "statement": "For every integer $n\\ge 1$, let $P_n$ be the rational matrix with entries $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Is $\\det(tI_n-P_n)$ irreducible in $\\mathbb Q[t]$ for every such $n$?",
+      "title": "Irreducibility of the characteristic polynomial of a shifted Pascal matrix"
+    },
+    "zh": {
+      "contribution": "解决一般阶数的情形，就能判定只把行起点后移一行是否总会得到有理数域上的不可约多项式。",
+      "credit": "Philip Weiss 在 MathOverflow 提出此问。Peter Taylor 在评论中指出了与 Touchard 多项式的联系，Fred Hucht 说明了系数与带符号的第二类斯特林数的关系。",
+      "motivation": "通常的帕斯卡矩阵是三角矩阵。若跳过第一行，所得矩阵的特征多项式会怎样？",
+      "statement": "对每个整数 $n\\ge 1$，令有理数矩阵 $P_n$ 的元素为 $(P_n)_{ij}=\\binom{i+1}{j}$，其中 $0\\le i,j<n$。多项式 $\\det(tI_n-P_n)$ 是否对每个这样的 $n$ 都在 $\\mathbb Q[t]$ 中不可约？",
+      "title": "移位帕斯卡矩阵的特征多项式是否总不可约？"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-152301-5770-ShiftedPascalCharacteristicPolynomialIrreducibility",
+  "review_scope": {
+    "boundary_cases": "Order one is included. The row argument is increased by one and the column argument is unchanged. There is no upper bound on the order.",
+    "correspondence": {
+      "conclusion": "For every integer $n\\ge 1$, let $P_n$ be the rational matrix with entries $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Is $\\det(tI_n-P_n)$ irreducible in $\\mathbb Q[t]$ for every such $n$?",
+      "correspondence": "The row and column types range from zero through one less than the dimension. Nat.choose is evaluated before casting to the rationals. Matrix.charpoly takes the determinant of the variable times the identity minus the matrix. Irreducible applies in the polynomial ring over the rationals.",
+      "definitions": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+      "hypotheses": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+      "reviewer": "site-review-l66D5oc1CrkKT1X6L4SGI4jDGjGx_rJNcN3K25gBasA",
+      "scope": "Order one is included. The row argument is increased by one and the column argument is unchanged. There is no upper bound on the order.",
+      "source_statement": "For every integer $n\\ge 1$, let $P_n$ be the rational matrix with entries $(P_n)_{ij}=\\binom{i+1}{j}$ for $0\\le i,j<n$. Is $\\det(tI_n-P_n)$ irreducible in $\\mathbb Q[t]$ for every such $n$?"
+    },
+    "dependencies": "Binomial coefficients, finite index types, rational matrices, characteristic polynomials and polynomial irreducibility.",
+    "domains": "Rows and columns both start at zero. Use the first $n$ columns of rows $1$ through $n$ of Pascal's triangle, with $\\binom{i+1}{j}=0$ if $j>i+1$. Here $I_n$ is the identity matrix and $t$ an indeterminate.",
+    "nonvacuity": "In dimension one the only matrix entry is one.",
+    "preparer": "site-publication-0beb6a12037dc9ba4239179c547256d015638484",
+    "reviewer": "site-review-l66D5oc1CrkKT1X6L4SGI4jDGjGx_rJNcN3K25gBasA",
+    "source_sha256": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34",
+    "target_digest": "7a516610dba13e3ae05ceba30e349f35ba5dbb1786d2ff9d6cd4d54cc80326ef"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Philip Weiss"
+    ],
+    "locator": "MathOverflow 515444, revision 1, opening definition and final question",
+    "path": "README.md",
+    "prior_credit": "Philip Weiss asked the question on MathOverflow. Peter Taylor pointed out the connection with Touchard polynomials and Fred Hucht described the signed Stirling coefficients in the comments.",
+    "revision": "0beb6a12037dc9ba4239179c547256d015638484",
+    "sha256": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34"
+  },
+  "source_digest": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34",
+  "sources": {
+    "README.md": {
+      "sha256": "f56c9674e4bd532cb73f8a51654c1dab9f5f2e3702874f99a447fa76bc1f6a34"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Choose.Basic\nimport Mathlib.LinearAlgebra.Matrix.Charpoly.Basic\n\ndef mo515444Matrix (n : ℕ) : Matrix (Fin n) (Fin n) ℚ :=\n  fun i j => (Nat.choose (i.val + 1) j.val : ℚ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 1 ≤ n → Irreducible (mo515444Matrix n).charpoly\n",
+    "state": "preparing",
+    "target_digest": "7a516610dba13e3ae05ceba30e349f35ba5dbb1786d2ff9d6cd4d54cc80326ef"
+  },
+  "target_id": "proposition"
+}
